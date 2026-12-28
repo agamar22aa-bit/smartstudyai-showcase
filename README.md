@@ -2,6 +2,8 @@
 
 A study planner for students with several exams close together. You add your exams, course files and free hours, and it builds one shared schedule for the whole exam period.
 
+**[Open the live demo](https://appypy-gaynijbvoguyjhr7ldnvhm.streamlit.app)** (sample data, no sign-up; if it is asleep, click "Yes, get this app back up!" and wait about a minute)
+
 ![Study plan screen](screenshots/2_study_plan.png)
 
 *The app is in Hebrew. The screenshots show a demo account.*
@@ -51,4 +53,4 @@ Python, Streamlit, and SQLite or PostgreSQL. AI services are optional.
 
 Built by a team of four Industrial Engineering & Management students and still in development. I led the product definition and was the main contributor to development.
 
-This page presents the product. The source code is private.
+The live demo runs without AI, so the learning space and glossary are not included and quiz questions are simpler than in the full app. The source code is private.
